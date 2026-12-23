@@ -1,46 +1,24 @@
-# 构建产物
+# build outputs
 build/
-build-*/
+/client/Makefile
 *.o
 *.obj
 *.exe
 *.dll
-debug/
-release/
-
-# qmake / moc
-Makefile.*
+*.so
+*.a
 moc_*.cpp
 moc_*.h
-qrc_*.cpp
 ui_*.h
-*.moc
-.qmake.stash
-*.pro.user
-*.pro.user.*
+qrc_*.cpp
 
-# 服务端二进制
-server/server
-
-# 发布包（含 Qt / FFmpeg 动态库，体积过大）
-meetingApp/
-
-# 依赖库
-*.a
-*.lib
-*.so
-*.so.*
-*.dylib
-
-# 编辑器 / 系统
+# IDE
+.vs/
 .vscode/
-.idea/
-.cache/
-*.swp
-.DS_Store
-Thumbs.db
-desktop.ini
+.qtcreator/
+*.pro.user*
 
-# 日志与本地配置
-*.log
-config.ini
+# runtime data / local notes
+users.txt
+.workbuddy/
+_project_notes/
