@@ -53,3 +53,4 @@ double lastCostMs();
 } // namespace VideoEffects
 
 #endif // VIDEOEFFECT_H
+

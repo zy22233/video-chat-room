@@ -266,3 +266,4 @@ void CameraCapturer::onVideoFrame(const QVideoFrame &frame)
 
     emit frameCaptured(img);
 }
+

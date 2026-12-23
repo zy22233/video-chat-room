@@ -290,3 +290,4 @@ private:
     static const int HEARTBEAT_MAX_MISS = 3;       // 最大心跳丢失次数
     static const int RECV_BUFFER_SIZE = 65536;     // 接收缓冲区大小
 };
+

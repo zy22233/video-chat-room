@@ -261,3 +261,4 @@ double lastCostMs()
 }
 
 } // namespace VideoEffects
+

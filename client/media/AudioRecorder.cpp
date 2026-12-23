@@ -113,3 +113,4 @@ void AudioRecorder::onAudioData(const QByteArray &data)
 {
     emit audioData(data);
 }
+

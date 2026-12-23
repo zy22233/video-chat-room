@@ -133,3 +133,4 @@ private:
     static const int DEFAULT_HEIGHT = 480;
     static const int DEFAULT_FPS = 15;
 };
+

@@ -561,3 +561,4 @@ ProtocolMessage ProtocolMessage::errorResp(const std::string &reqType, int code,
     resp.error_msg = msg;
     return resp;
 }
+

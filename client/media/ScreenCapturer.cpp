@@ -109,3 +109,4 @@ void ScreenCapturer::onCaptureTimer()
         emit screenCaptured(image);
     }
 }
+

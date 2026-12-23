@@ -88,3 +88,4 @@ private:
     static const int CHANNEL_COUNT = 1;
     static const int SAMPLE_SIZE = 16;
 };
+

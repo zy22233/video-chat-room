@@ -77,3 +77,4 @@ HEADERS += \
 
 # 通用线程库
 LIBS += -lpthread
+

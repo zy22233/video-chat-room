@@ -367,3 +367,4 @@ void VideoEncoder::release()
 
     qDebug() << "H.264编码器资源已释放";
 }
+

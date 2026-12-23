@@ -92,3 +92,4 @@ private:
     static const int DEFAULT_WIDTH = 1280;           // 默认宽度
     static const int DEFAULT_HEIGHT = 720;           // 默认高度
 };
+

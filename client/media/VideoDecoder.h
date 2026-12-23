@@ -100,3 +100,4 @@ private:
     int m_height;                     // 视频高度
     bool m_initialized;               // 是否已初始化
 };
+

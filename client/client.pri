@@ -28,3 +28,4 @@ SOURCES += \
     $$PWD/media/AudioRecorder.cpp \
     $$PWD/media/AudioPlayer.cpp \
     $$PWD/media/ScreenCapturer.cpp
+
