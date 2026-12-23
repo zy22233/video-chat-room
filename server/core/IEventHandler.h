@@ -32,3 +32,4 @@ public:
 
     virtual int fd() const = 0;            // 返回自己管的 fd，EventLoop 拿它当查找的 key
 };
+

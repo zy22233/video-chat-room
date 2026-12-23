@@ -58,3 +58,4 @@ void Room::transferHost(int newHostId) {  // 新房主必须已在房间里才�
         LOG_INFO("Room", "房间 ", roomId_, " 房主转移给 user_id=", newHostId);
     }
 }
+

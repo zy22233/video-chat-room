@@ -76,3 +76,4 @@ size_t SessionManager::sessionCount() const {  // 当前在线会话数
     std::lock_guard<std::mutex> lock(mutex_);
     return sessions_.size();
 }
+

@@ -50,3 +50,4 @@ private:
     NewConnectionCallback newConnCallback_; // 新连接回调
     bool listening_;                        // 是否已经注册过，防止重复 listen()
 };
+

@@ -61,3 +61,4 @@ private:
     std::map<std::string, int> usernameMap_; // username -> fd
     std::unordered_map<int, std::shared_ptr<ClientSession>> sessions_;
 };
+

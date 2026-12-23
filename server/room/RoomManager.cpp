@@ -128,3 +128,4 @@ size_t RoomManager::roomCount() const {  // 当前房间总数
     std::lock_guard<std::mutex> lock(mutex_);
     return rooms_.size();
 }
+

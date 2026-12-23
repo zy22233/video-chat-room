@@ -116,3 +116,4 @@ private:
     // 统一关闭：通知同房间成员 → 注销会话 → 注销 epoll → 关连接
     void doClose();
 };
+

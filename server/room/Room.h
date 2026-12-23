@@ -51,3 +51,4 @@ private:
     int sharingUserId_ = 0;                                   // 正在共享的人，0 = 没人共享
     std::vector<std::shared_ptr<ClientSession>> members_;     // 成员（持有 shared_ptr 保证存活）
 };
+

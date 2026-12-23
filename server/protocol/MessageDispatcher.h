@@ -73,3 +73,4 @@ private:
     void handleQuit(std::shared_ptr<ClientSession> session);  // 客户端主动退出：触发关闭流程
     void handleListRooms(std::shared_ptr<ClientSession> session); // 房间列表：回 room_list_resp
 };
+

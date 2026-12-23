@@ -114,3 +114,4 @@ private:
 #define LOG_INFO(tag, ...)  Logger::instance().info(tag, __VA_ARGS__)
 #define LOG_WARN(tag, ...)  Logger::instance().warn(tag, __VA_ARGS__)
 #define LOG_ERROR(tag, ...) Logger::instance().error(tag, __VA_ARGS__)
+

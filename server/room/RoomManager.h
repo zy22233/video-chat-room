@@ -69,3 +69,4 @@ private:
     std::map<int, int> userRoom_;                             // user_id → room_id
     int  nextRoomId_;                                          // 下一个可分配的房间号
 };
+

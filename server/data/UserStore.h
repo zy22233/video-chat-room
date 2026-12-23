@@ -45,3 +45,4 @@ bool verify(const std::string &username, const std::string &password);
 bool isValidUsername(const std::string &username);
 
 } // namespace UserStore
+

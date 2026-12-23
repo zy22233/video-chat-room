@@ -152,3 +152,4 @@ bool isValidUsername(const std::string &username)
 }
 
 } // namespace UserStore
+

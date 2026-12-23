@@ -65,3 +65,4 @@ void Acceptor::handleRead() {  // accept 一个连接 → 设非阻塞 → 取�
 void Acceptor::handleError() {  // 监听 fd 出错基本等于该 socket 已废
     LOG_ERROR("Acceptor", "监听fd错误 fd=", listenFd_);
 }
+

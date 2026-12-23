@@ -69,3 +69,4 @@ private:
     struct sockaddr_in peerAddr_;   // 对端地址
     std::atomic<bool> connected_;   // 是否仍然连着（对端关闭/出错时置 false）
 };
+

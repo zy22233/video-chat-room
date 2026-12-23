@@ -445,3 +445,4 @@ void MessageDispatcher::handleShareScreen(std::shared_ptr<ClientSession> session
         member->sendMessage(st);//向其他用户发送共享状态消息
     }
 }
+
